@@ -1,2 +1,2 @@
 # Diabetes_Prediction
-Predicts possibility of Diabetes based on insulin level.
+Predicts possibility of Diabetes based on glucose and insulin levels.
